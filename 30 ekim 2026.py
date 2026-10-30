@@ -40,3 +40,10 @@ hafta = ["pazartesi","salı","çarşamba","perşembe","cuma","cumartesi","pazar"
 print(hafta)
 for gun in hafta:
     print(gun,end=" ")
+
+#metodlar
+def selam():
+    print("Merhaba")
+    print("selam")
+    print("naber")
+selam()

@@ -12,3 +12,11 @@ print(len(liste_np))
 liste_pd= pd.array(liste)
 print(type(liste_pd))
 print(len(liste_pd))
+
+import seaborn as sns
+data = sns.load_dataset('iris')
+print(data)
+print(data.head())
+print(data.head(10))
+print(data.tail())
+print(data.tail(7))
